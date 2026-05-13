@@ -1,7 +1,7 @@
 name: 'Add Remove Label'
 description: 'add or remove pull requests label'
 branding:
-  icon: 'edit'  
+  icon: 'edit'
   color: 'yellow'
 inputs:
   token:
@@ -21,5 +21,5 @@ inputs:
     required: true
     default: ''
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
